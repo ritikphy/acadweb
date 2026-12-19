@@ -87,7 +87,8 @@
       <!-- <p class="section-intro reveal">Typed course notes, research internships, and small projects along the way.</p> -->
 
       <div class="filter-bar reveal">
-        <button class="filter-btn is-active" data-filter="all">All</button>
+        <button class="filter-btn is-active" data-filter="featured">Featured</button>
+        <button class="filter-btn" data-filter="all">All</button>
         <button class="filter-btn" data-filter="notes">Course Notes</button>
         <button class="filter-btn" data-filter="internship">Internships</button>
         <button class="filter-btn" data-filter="projects">Projects</button>
@@ -97,7 +98,7 @@
 
         <!-- PROJECT CARD (template — duplicate this block for each new project) -->
 
-        <article class="project-card" data-category="projects">
+        <article class="project-card" data-category="projects" data-featured>
           <div class="project-card__body">
             <p class="project-card__tag">BS Projects</p>
             <h3 class="project-card__title">Quantum Weak Measurement and Weak-Value Amplification in Interferometric Polarimetry</h3>
@@ -108,7 +109,7 @@
           </div>
         </article>
 
-        <article class="project-card" data-category="projects">
+        <article class="project-card" data-category="projects" data-featured>
           <div class="project-card__body">
             <p class="project-card__tag">Course Project</p>
             <h3 class="project-card__title">Delayed-Choice Quantum Eraser</h3>
